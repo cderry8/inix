@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import type { Workspace } from "@/types";
 import { useAuthStore } from "@/stores/authStore";
+import { NotificationsDropdown } from "./NotificationsDropdown";
 
 const nav = (wid: string) =>
   [
@@ -126,12 +127,18 @@ export function Sidebar({ workspaceId }: { workspaceId: string }) {
       </nav>
 
       <div className="mt-auto space-y-1 border-t border-white/[0.06] p-2">
-        <Link href="/notifications">
-          <div className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-white/55 hover:bg-white/[0.05] hover:text-white/85">
-            <span>🔔</span>
-            {open ? <span>Notifications</span> : null}
-          </div>
-        </Link>
+        <div className={open ? "" : "flex justify-center"}>
+          {open ? (
+            <NotificationsDropdown workspaceId={workspaceId} />
+          ) : (
+            <Link
+              href="/notifications"
+              className="flex items-center justify-center rounded-xl p-2 text-white/55 hover:bg-white/[0.05] hover:text-white/85"
+            >
+              <span className="text-base">🔔</span>
+            </Link>
+          )}
+        </div>
         <Link href="/settings">
           <div className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-white/55 hover:bg-white/[0.05] hover:text-white/85">
             <span>⚙</span>

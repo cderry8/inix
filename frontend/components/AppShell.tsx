@@ -2,6 +2,8 @@
 
 import { Sidebar } from "@/components/Sidebar";
 import { Topbar } from "@/components/Topbar";
+import { CommandPalette } from "@/components/CommandPalette";
+import { KeyboardShortcuts } from "@/components/KeyboardShortcuts";
 import { useWorkspaceSocket } from "@/hooks/useWorkspaceSocket";
 
 export function AppShell({
@@ -21,6 +23,8 @@ export function AppShell({
         <Topbar workspaceId={workspaceId} title={title} />
         <main className="min-h-0 flex-1 overflow-y-auto p-4 md:p-6">{children}</main>
       </div>
+      <CommandPalette workspaceId={workspaceId} />
+      <KeyboardShortcuts />
     </div>
   );
 }

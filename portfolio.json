@@ -1,0 +1,43 @@
+{
+  "id": 4,
+  "title": "Inix",
+  "description": "Real-time collaborative workspace combining documents, chat, and tasks in one unified platform. Built with Next.js, Node.js, Socket.IO, and MongoDB. Features live co-editing, typing indicators, Kanban boards, and presence tracking.",
+  "liveUrl": "https://inix-teal.vercel.app/",
+  "repoUrl": "https://github.com/cderry8/inix",
+  "githubUrl": "https://github.com/cderry8/inix",
+  "videoUrl": "",
+  "detailsUrl": "/projects/4",
+  "year": 2025,
+  "role": "Full-stack engineer",
+  "status": "live",
+  "highlights": [
+    "Real-time collaboration",
+    "Live document co-editing",
+    "Socket.IO messaging",
+    "Kanban task board",
+    "Command palette (⌘K)",
+    "Global search",
+    "Vercel Analytics & Speed Insights",
+    "JWT authentication",
+    "Dark-first UI"
+  ],
+  "technologies": [
+    "Next",
+    "NodeJS",
+    "TypeScript",
+    "Tailwind",
+    "MongoDB",
+    "Express",
+    "SocketIO"
+  ],
+  "images": [
+    "/inix/1.png",
+    "/inix/2.png",
+    "/inix/3.png",
+    "/inix/4.png",
+    "/inix/5.png",
+    "/inix/6.png",
+    "/inix/7.png"
+  ],
+  "additionalInfo": "Designed and developed a full-stack real-time workspace platform for teams. Inix combines Notion-grade documents, Slack-grade chat, and Linear-grade tasks into one unified interface. Implemented live co-editing with presence indicators, Socket.IO-powered messaging with typing indicators, and a drag-and-drop Kanban board. Built a command palette (⌘K) for quick navigation and global search across documents, messages, and tasks. Integrated Vercel Analytics and Speed Insights for performance monitoring. Features a dark-first, glassmorphic UI with smooth animations using Framer Motion. Backend built with Node.js, Express, and MongoDB with JWT authentication, refresh tokens, and role-based access control (Owner, Admin, Member)."
+}
