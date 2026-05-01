@@ -8,7 +8,7 @@ import { api } from "@/lib/api";
 import type { NotificationItem } from "@/types";
 import { formatDistanceToNow } from "date-fns";
 
-export function NotificationsDropdown({ workspaceId }: { workspaceId: string }) {
+export function NotificationsDropdown() {
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [items, setItems] = useState<NotificationItem[] | null>(null);

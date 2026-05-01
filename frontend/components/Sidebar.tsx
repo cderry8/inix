@@ -129,7 +129,7 @@ export function Sidebar({ workspaceId }: { workspaceId: string }) {
       <div className="mt-auto space-y-1 border-t border-white/[0.06] p-2">
         <div className={open ? "" : "flex justify-center"}>
           {open ? (
-            <NotificationsDropdown workspaceId={workspaceId} />
+            <NotificationsDropdown />
           ) : (
             <Link
               href="/notifications"
